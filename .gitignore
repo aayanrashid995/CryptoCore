@@ -8,4 +8,4 @@ harvested_database.json
 
 # Virtual environments
 venv/
-env/
+env/benchmarks/tls_bench/tls_bench
